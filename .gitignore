@@ -35,5 +35,6 @@ build/
 ### Runtime & secrets ###
 files/
 src/test/file/
-src/main/resources/application-dev.yml
-src/main/resources/application-prod.yml
+/application-dev.yml
+/application-prod.yml
+/DEPLOY.md

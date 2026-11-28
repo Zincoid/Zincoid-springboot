@@ -127,7 +127,7 @@ public final class FileUtil {
                     : Error.FILE_TYPE_UNSUPPORTED);
         }
         String filename = UUID.randomUUID() + "." + extension;
-        Path targetPath = Paths.get(path, filename);
+        Path targetPath = Paths.get(path, filename).toAbsolutePath().normalize();
         try {
             Files.createDirectories(targetPath.getParent());
             file.transferTo(targetPath.toFile());
